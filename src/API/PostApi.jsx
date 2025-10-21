@@ -21,3 +21,7 @@ export const DeletePost = (id) => {
     // example: DELETE https://jsonplaceholder.typicode.com/posts/3
     return api.delete(`/posts/${id}`);
 }
+// ✅ ADD Method
+export const AddPost = (post) => {
+  return api.post("/posts", post);
+};
